@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "count": 2,
-  "ingredient": {
-    "item": "eldritchrealms:shadowslate_bricks"
-  },
-  "result": "eldritchrealms:shadowslate_tile_slab"
-}

@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "eldritchrealms:block/polished_eldritch_limestone",
-    "side": "eldritchrealms:block/polished_eldritch_limestone",
-    "top": "eldritchrealms:block/polished_eldritch_limestone"
-  }
-}

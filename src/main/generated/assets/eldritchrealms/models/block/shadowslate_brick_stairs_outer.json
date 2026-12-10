@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "eldritchrealms:block/shadowslate_bricks",
-    "side": "eldritchrealms:block/shadowslate_bricks",
-    "top": "eldritchrealms:block/shadowslate_bricks"
-  }
-}

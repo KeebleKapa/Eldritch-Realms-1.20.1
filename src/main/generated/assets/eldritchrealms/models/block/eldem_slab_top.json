@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "eldritchrealms:block/eldem_planks",
-    "side": "eldritchrealms:block/eldem_planks",
-    "top": "eldritchrealms:block/eldem_planks"
-  }
-}

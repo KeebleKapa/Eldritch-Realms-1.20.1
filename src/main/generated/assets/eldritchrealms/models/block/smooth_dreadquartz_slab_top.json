@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "eldritchrealms:block/smooth_dreadquartz",
-    "side": "eldritchrealms:block/smooth_dreadquartz",
-    "top": "eldritchrealms:block/smooth_dreadquartz"
-  }
-}

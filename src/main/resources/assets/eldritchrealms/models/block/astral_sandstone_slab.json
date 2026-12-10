@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "eldritchrealms:block/astral_sandstone",
-    "side": "eldritchrealms:block/astral_sandstone",
-    "top": "eldritchrealms:block/astral_sandstone"
-  }
-}

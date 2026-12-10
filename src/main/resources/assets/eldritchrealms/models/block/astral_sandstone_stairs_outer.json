@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "eldritchrealms:block/astral_sandstone_bottom",
-    "side": "eldritchrealms:block/astral_sandstone",
-    "top": "eldritchrealms:block/astral_sandstone_top"
-  }
-}

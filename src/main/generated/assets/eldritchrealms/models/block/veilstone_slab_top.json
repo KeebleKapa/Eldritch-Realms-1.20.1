@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "eldritchrealms:block/veilstone",
-    "side": "eldritchrealms:block/veilstone",
-    "top": "eldritchrealms:block/veilstone"
-  }
-}

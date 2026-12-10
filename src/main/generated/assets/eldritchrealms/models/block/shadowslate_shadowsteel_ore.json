@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "eldritchrealms:block/shadowslate_shadowsteel_ore"
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "count": 2,
-  "ingredient": {
-    "item": "eldritchrealms:eldritch_limestone"
-  },
-  "result": "eldritchrealms:eldritch_limestone_slab"
-}

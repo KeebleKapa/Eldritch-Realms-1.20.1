@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cross",
-  "textures": {
-    "cross": "eldritchrealms:block/umbram_oak_sapling"
-  }
-}

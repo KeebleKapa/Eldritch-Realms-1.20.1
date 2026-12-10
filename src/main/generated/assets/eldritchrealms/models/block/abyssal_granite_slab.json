@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "eldritchrealms:block/abyssal_granite",
-    "side": "eldritchrealms:block/abyssal_granite",
-    "top": "eldritchrealms:block/abyssal_granite"
-  }
-}

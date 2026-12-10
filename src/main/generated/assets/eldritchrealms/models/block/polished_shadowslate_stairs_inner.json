@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "eldritchrealms:block/polished_shadowslate",
-    "side": "eldritchrealms:block/polished_shadowslate",
-    "top": "eldritchrealms:block/polished_shadowslate"
-  }
-}

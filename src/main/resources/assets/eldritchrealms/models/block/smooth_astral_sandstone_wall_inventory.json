@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/wall_inventory",
-  "textures": {
-    "wall": "eldritchrealms:block/astral_sandstone_top"
-  }
-}

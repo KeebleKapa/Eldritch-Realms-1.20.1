@@ -1,0 +1,35 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+#issueTrackerURL = ""
+license = "ZLib"
+
+[[mods]]
+modId = "eldritchrealms"
+version = "${version}"
+displayName = "Eldritch Realms"
+authors = "KeebleKapa"
+description = '''
+The Eldritch Realm, a dimension that defies the laws of nature and plunges the intrepid explorer into an otherworldly landscape of cosmic horror.
+'''
+logoFile = "assets/eldritchrealms/icon.png"
+
+[[dependencies.eldritchrealms]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.eldritchrealms]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.eldritchrealms]]
+modId = "architectury"
+mandatory = true
+versionRange = "[9.1.12,)"
+ordering = "AFTER"
+side = "BOTH"

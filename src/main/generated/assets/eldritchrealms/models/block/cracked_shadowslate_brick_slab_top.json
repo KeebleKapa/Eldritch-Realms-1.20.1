@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "eldritchrealms:block/cracked_shadowslate_bricks",
-    "side": "eldritchrealms:block/cracked_shadowslate_bricks",
-    "top": "eldritchrealms:block/cracked_shadowslate_bricks"
-  }
-}

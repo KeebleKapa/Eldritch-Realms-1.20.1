@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "eldritchrealms:block/smooth_enigma_basalt_bricks",
-    "side": "eldritchrealms:block/smooth_enigma_basalt_bricks",
-    "top": "eldritchrealms:block/smooth_enigma_basalt_bricks"
-  }
-}

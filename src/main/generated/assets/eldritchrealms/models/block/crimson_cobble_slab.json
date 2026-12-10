@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "eldritchrealms:block/crimson_cobble",
-    "side": "eldritchrealms:block/crimson_cobble",
-    "top": "eldritchrealms:block/crimson_cobble"
-  }
-}
