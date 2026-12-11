@@ -1,35 +1,32 @@
 package net.keeblekapa.eldritchrealms;
 
-import com.google.common.base.Suppliers;
-import dev.architectury.registry.CreativeTabRegistry;
-import dev.architectury.registry.registries.DeferredRegister;
-import dev.architectury.registry.registries.RegistrarManager;
-import dev.architectury.registry.registries.RegistrySupplier;
-import net.minecraft.core.registries.Registries;
-import net.minecraft.network.chat.Component;
-import net.minecraft.world.item.CreativeModeTab;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-
-import java.util.function.Supplier;
+import net.keeblekapa.eldritchrealms.block.EldritchRealmsBlocks;
+import net.keeblekapa.eldritchrealms.block.EldritchRealmsFluids;
+import net.keeblekapa.eldritchrealms.block.entity.EldritchrealmsBlockEntities;
+import net.keeblekapa.eldritchrealms.entity.EldritchRealmsEntities;
+import net.keeblekapa.eldritchrealms.item.EldritchRealmsItems;
+import net.keeblekapa.eldritchrealms.item.EldritchRealmsItemGroups;
+import net.keeblekapa.eldritchrealms.registry.EldritchRealmsRegistries;
+import net.keeblekapa.eldritchrealms.sound.EldritchRealmsSounds;
+import net.keeblekapa.eldritchrealms.world.tree.EldritchRealmsTrunkPlacerTypes;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 
 public class EldritchRealms {
     public static final String MOD_ID = "eldritchrealms";
-    // We can use this if we don't want to use DeferredRegister
-    public static final Supplier<RegistrarManager> REGISTRIES = Suppliers.memoize(() -> RegistrarManager.get(MOD_ID));
+    public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
-    // Registering a new creative tab
-    public static final DeferredRegister<CreativeModeTab> TABS = DeferredRegister.create(MOD_ID, Registries.CREATIVE_MODE_TAB);
-    public static final RegistrySupplier<CreativeModeTab> EXAMPLE_TAB = TABS.register("example_tab", () ->
-            CreativeTabRegistry.create(Component.translatable("itemGroup." + MOD_ID + ".example_tab"),
-                    () -> new ItemStack(EldritchRealms.EXAMPLE_ITEM.get())));
-    
-    public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(MOD_ID, Registries.ITEM);
-    public static final RegistrySupplier<Item> EXAMPLE_ITEM = ITEMS.register("example_item", () ->
-            new Item(new Item.Properties().arch$tab(EldritchRealms.EXAMPLE_TAB)));
-    
     public static void init() {
-        TABS.register();
-        ITEMS.register();
+        LOGGER.info("Initializing Eldritch Realms");
+        EldritchRealmsSounds.registerSounds();
+        EldritchRealmsFluids.registerFluids();
+        EldritchRealmsBlocks.registerBlocks();
+        EldritchRealmsEntities.registerEntities();
+        EldritchRealmsItems.registerItems();
+        EldritchrealmsBlockEntities.registerBlockEntities();
+        EldritchRealmsTrunkPlacerTypes.register();
+        EldritchRealmsItemGroups.registerItemGroups();
+        EldritchRealmsRegistries.register();
+        EldritchRealmsEntities.registerAttributes();
     }
 }

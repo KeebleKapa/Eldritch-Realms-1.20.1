@@ -27,3 +27,15 @@ publishing {
         // Add repositories to publish to here.
     }
 }
+
+sourceSets {
+    main {
+        resources {
+            srcDir "src/main/generated"
+        }
+    }
+}
+
+base {
+    archivesName = "${rootProject.archives_base_name}-common"
+}
