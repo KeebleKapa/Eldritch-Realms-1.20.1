@@ -52,3 +52,6 @@ allprojects {
         withSourcesJar()
     }
 }
+base {
+    archivesName = "${rootProject.archives_base_name}-main"
+}

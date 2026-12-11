@@ -2,6 +2,10 @@ plugins {
     id "com.github.johnrengelman.shadow" version "7.1.2"
 }
 
+repositories {
+    maven { url = "https://cursemaven.com"; content { includeGroup "curse.maven" } }
+}
+
 architectury {
     platformSetupLoomIde()
     forge()
@@ -15,7 +19,6 @@ loom {
         extraAccessWideners.add loom.accessWidenerPath.get().asFile.name
 
         mixinConfig "eldritchrealms-common.mixins.json"
-        mixinConfig "eldritchrealms.mixins.json"
     }
 }
 
@@ -34,6 +37,8 @@ dependencies {
 
     common(project(path: ":common", configuration: "namedElements")) { transitive false }
     shadowCommon(project(path: ":common", configuration: "transformProductionForge")) { transitive = false }
+
+    modImplementation "curse.maven:custom-portal-api-reforged-902717:${rootProject.customportalapi_forge_file}"
 }
 
 processResources {
@@ -81,4 +86,8 @@ publishing {
     repositories {
         // Add repositories to publish to here.
     }
+}
+
+base {
+    archivesName = "${rootProject.archives_base_name}-forge"
 }

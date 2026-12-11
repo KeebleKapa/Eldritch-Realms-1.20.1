@@ -9,6 +9,19 @@ architectury {
 
 loom {
     accessWidenerPath = project(":common").loom.accessWidenerPath
+
+    runs {
+        datagen {
+            inherit client
+            name "Data Generation"
+
+            vmArg "-Dfabric-api.datagen"
+            vmArg "-Dfabric-api.datagen.modid=eldritchrealms"
+            vmArg "-Dfabric-api.datagen.output-dir=${project(":common").file("src/main/generated")}"
+
+            runDir "build/datagen"
+        }
+    }
 }
 
 configurations {
@@ -19,7 +32,13 @@ configurations {
     developmentFabric.extendsFrom common
 }
 
+repositories {
+    maven { url = "https://cursemaven.com"; content { includeGroup "curse.maven" } }
+    maven { url = "https://maven.kyrptonaught.dev" }
+}
+
 dependencies {
+    modCompileOnly "curse.maven:terrablender-fabric-565956:6290449"
     modImplementation "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
     modApi "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_version}"
     // Remove the next line if you don't want to depend on the API
@@ -27,6 +46,9 @@ dependencies {
 
     common(project(path: ":common", configuration: "namedElements")) { transitive false }
     shadowCommon(project(path: ":common", configuration: "transformProductionFabric")) { transitive false }
+
+    modImplementation "net.kyrptonaught:customportalapi:${rootProject.customportalapi_fabric_version}"
+    include "net.kyrptonaught:customportalapi:${rootProject.customportalapi_fabric_version}"
 }
 
 processResources {
@@ -74,4 +96,7 @@ publishing {
     repositories {
         // Add repositories to publish to here.
     }
+}
+base {
+    archivesName = "${rootProject.archives_base_name}-fabric"
 }

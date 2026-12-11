@@ -17,6 +17,12 @@
   "entrypoints": {
     "main": [
       "net.keeblekapa.eldritchrealms.fabric.EldritchRealmsFabric"
+    ],
+    "client": [
+      "net.keeblekapa.eldritchrealms.fabric.EldritchRealmsFabricClient"
+    ],
+    "fabric-datagen": [
+      "net.keeblekapa.eldritchrealms.fabric.EldritchRealmsDataGenerator"
     ]
   },
   "mixins": [
@@ -24,8 +30,11 @@
     "eldritchrealms-common.mixins.json"
   ],
   "depends": {
-    "fabric": "*",
-    "minecraft": ">=1.20.1",
-    "architectury": ">=9.1.12"
+    "minecraft": "~1.20.1",
+    "architectury": ">=9.2.14",
+    "customportalapi": ">=0.0.1-beta65-1.20",
+    "fabricloader": ">=0.17.2",
+    "fabric-api": "*",
+    "java": ">=17"
   }
 }
